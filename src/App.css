@@ -1,0 +1,70 @@
+/* src/App.css */
+/* Custom styles can go here, but Tailwind CSS handles most of the styling */
+
+/* Hide the scrollbar for the main content to mimic TikTok's full-screen video experience */
+body {
+    overflow: hidden;
+}
+
+/* Ensure our root element takes full height and width */
+#root {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1a202c; /* Dark background */
+}
+
+/* Styling for the video player container to ensure it covers the screen well */
+.video-player-container {
+    scroll-snap-align: start; /* For smooth scrolling between videos */
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black; /* Background for videos */
+}
+
+/* Styling for the video element itself */
+.video-player-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Ensure video fits within its container, use 'cover' for full-bleed */
+}
+.feed{
+    height: 100%;
+    overflow-y: scroll;
+    scroll-snap-type:y mandatory;
+}
+.video-conateiner{
+    height:100%;
+    position:relative;
+    scroll-snap-align: start;
+}
+.video-overlay{
+    position: absolute;
+    bottom:20px;
+    right:20px;
+    text-align: right;
+    color:#fff;
+    text-shadow: 1px 1px 2px black;
+
+}
+.video-overlay button{
+    background: rgba(0, 0, 0, 0.5);
+    color:#fff;
+    border:none;
+    padding: 5px 10px;
+    margin:5px 0;
+    cursor: pointer;
+}
+.video-overlay input{
+       background: rgba(0, 0, 0, 0.5);
+    color:#fff;
+    border:none;
+    padding: 5px ;
+    margin:5px 0;
+}
